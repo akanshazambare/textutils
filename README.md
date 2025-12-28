@@ -4,16 +4,6 @@ TextUtils is a powerful, user-friendly React web app that allows you to manipula
 
 ---
 
-### Screenshots
-
-#### Home Page
-![Home Page](screenshots/homepage.png)
-
-#### Dark Mode
-![Dark Mode](screenshots/darkmode.png)
-
-#### About Page
-![About Page](screenshots/about.png)
 
 ## Features
 
@@ -33,9 +23,14 @@ TextUtils is a powerful, user-friendly React web app that allows you to manipula
 
 ## Demo
 
-_Add a screenshot or GIF of your app here._
+#### Home Page
+![Home Page](screenshots/homepage.png)
 
----
+#### Dark Mode
+![Dark Mode](screenshots/darkmode.png)
+
+#### About Page
+![About Page](screenshots/about.png)
 
 ## Installation
 
